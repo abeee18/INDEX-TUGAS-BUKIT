@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percabangan Javascript</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #00c9ff, #92fe9d);
+            text-align: center;
+            color: #333;
+        }
+
+        /* tombol kembali */
+        .btn-back{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+            background: rgba(0,0,0,0.2);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-back:hover{
+            background: rgba(0,0,0,0.4);
+            transform: scale(1.05);
+        }
+
+        .container {
+            margin-top: 80px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+            width: 300px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        input {
+            padding: 10px;
+            margin-top: 10px;
+            width: 80%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: #00b894;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #019875;
+            transform: scale(1.05);
+        }
+
+        #hasil {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- tombol kembali -->
+    <button class="btn-back" onclick="kembali()">⬅ Kembali</button>
+
+    <div class="container">
+        <h1>🎯 Percabangan (If - Else)</h1>
+        <p>Masukkan nilai kamu:</p>
+
+        <div class="box">
+            <input type="number" id="nilai" placeholder="Contoh: 85">
+            <br>
+            <button onclick="cekNilai()">Cek Hasil</button>
+
+            <div id="hasil"></div>
+        </div>
+    </div>
+
+    <script>
+        function kembali(){
+            window.location.href = "index.html";
+        }
+
+        function cekNilai() {
+            let nilai = document.getElementById("nilai").value;
+            let hasil = document.getElementById("hasil");
+
+            if (nilai >= 90) {
+                hasil.innerHTML = "🔥 Nilai A (Sangat Baik)";
+            } else if (nilai >= 75) {
+                hasil.innerHTML = "👍 Nilai B (Baik)";
+            } else if (nilai >= 60) {
+                hasil.innerHTML = "🙂 Nilai C (Cukup)";
+            } else if (nilai >= 40) {
+                hasil.innerHTML = "😐 Nilai D (Kurang)";
+            } else {
+                hasil.innerHTML = "❌ Nilai E (Gagal)";
+            }
+        }
+    </script>
+
+</body>
+</html>

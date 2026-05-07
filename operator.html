@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Operator Javascript</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff7e5f, #feb47b);
+            color: white;
+            text-align: center;
+        }
+
+        /* tombol kembali */
+        .btn-back{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn-back:hover{
+            background: rgba(255,255,255,0.4);
+            transform: scale(1.05);
+        }
+
+        .container {
+            margin-top: 70px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        .box {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-top: 20px;
+            width: 320px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            border-radius: 8px;
+            border: none;
+            width: 80%;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: #6a11cb;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background: #2575fc;
+        }
+
+        #hasil {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .item {
+            background: rgba(0,0,0,0.2);
+            padding: 8px;
+            border-radius: 8px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- tombol kembali -->
+    <button class="btn-back" onclick="kembali()">⬅ Kembali</button>
+
+    <div class="container">
+        <h1>🧮 Operator Javascript</h1>
+        <p>Masukkan 2 angka lalu klik tombol!</p>
+
+        <div class="box">
+            <input type="number" id="angka1" placeholder="Masukkan angka pertama">
+            <input type="number" id="angka2" placeholder="Masukkan angka kedua">
+            <br>
+            <button onclick="hitung()">Hitung</button>
+
+            <div id="hasil"></div>
+        </div>
+    </div>
+
+    <script>
+        function kembali(){
+            window.location.href = "index.html";
+        }
+
+        function hitung() {
+            let a = parseFloat(document.getElementById("angka1").value);
+            let b = parseFloat(document.getElementById("angka2").value);
+
+            if (isNaN(a) || isNaN(b)) {
+                document.getElementById("hasil").innerHTML = "<p>⚠️ Masukkan angka yang valid!</p>";
+                return;
+            }
+
+            let hasil = `
+                <div class="item">Penjumlahan (+): ${a + b}</div>
+                <div class="item">Pengurangan (-): ${a - b}</div>
+                <div class="item">Perkalian (*): ${a * b}</div>
+                <div class="item">Pembagian (/): ${a / b}</div>
+                <div class="item">Modulus (%): ${a % b}</div>
+                <div class="item">Perbandingan (>): ${a > b}</div>
+                <div class="item">Perbandingan (==): ${a == b}</div>
+            `;
+
+            document.getElementById("hasil").innerHTML = hasil;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Variabel & Tipe Data</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 80px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            display: inline-block;
+            width: 300px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: #ff9a9e;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff6a88;
+            transform: scale(1.05);
+        }
+
+        #output {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .item {
+            background: rgba(0,0,0,0.2);
+            padding: 10px;
+            border-radius: 10px;
+            margin: 8px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🎯 Variabel & Tipe Data</h1>
+        <p>Klik tombol untuk melihat contoh variabel dan tipe data!</p>
+
+        <div class="card">
+            <button onclick="tampilkanData()">Tampilkan Data</button>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script>
+        function tampilkanData() {
+            // Variabel dengan berbagai tipe data
+            let nama = "Bukit";         // string
+            let umur = 16;              // number
+            let pelajar = true;         // boolean
+            let hobi = ["Badminton", "Kayang", "Jungkir balik"]; // array
+            let siswa = {               // object
+                nama: "Bukit",
+                kelas: "XI TJKT 1"
+            };
+
+            let hasil = `
+                <div class="item">Nama: ${nama} (string)</div>
+                <div class="item">Umur: ${umur} (number)</div>
+                <div class="item">Pelajar: ${pelajar} (boolean)</div>
+                <div class="item">Hobi: ${hobi.join(", ")} (array)</div>
+                <div class="item">Objek: ${siswa.nama} - ${siswa.kelas} (object)</div>
+            `;
+
+            document.getElementById("output").innerHTML = hasil;
+        }
+    </script>
+
+</body>
+</html>

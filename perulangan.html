@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perulangan Javascript</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 80px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #333;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+            width: 320px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        input {
+            padding: 10px;
+            margin-top: 10px;
+            width: 80%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: #6c5ce7;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #4834d4;
+            transform: scale(1.05);
+        }
+
+        #hasil {
+            margin-top: 15px;
+            text-align: left;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .item {
+            background: #f1f2f6;
+            padding: 8px;
+            border-radius: 8px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🔁 Perulangan (Looping)</h1>
+        <p>Masukkan angka untuk membuat perulangan:</p>
+
+        <div class="box">
+            <input type="number" id="jumlah" placeholder="Contoh: 5">
+            <br>
+            <button onclick="jalankanLoop()">Mulai Loop</button>
+
+            <div id="hasil"></div>
+        </div>
+    </div>
+
+    <script>
+        function jalankanLoop() {
+            let jumlah = document.getElementById("jumlah").value;
+            let hasil = document.getElementById("hasil");
+
+            if (jumlah === "" || jumlah <= 0) {
+                hasil.innerHTML = "<p>⚠️ Masukkan angka yang valid!</p>";
+                return;
+            }
+
+            let output = "";
+
+            // Perulangan FOR
+            for (let i = 1; i <= jumlah; i++) {
+                output += `<div class="item">Perulangan ke-${i}</div>`;
+            }
+
+            hasil.innerHTML = output;
+        }
+    </script>
+
+</body>
+</html>

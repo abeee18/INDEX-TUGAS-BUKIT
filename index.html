@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Belajar JS</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 50px;
+            font-size: 2.8em;
+        }
+
+        p {
+            opacity: 0.8;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+            text-decoration: none;
+            color: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.03);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 30px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🚀 Dashboard Belajar JavaScript</h1>
+    <p>Pilih materi yang ingin kamu pelajari</p>
+
+    <div class="menu">
+        <a href="fungsioutput.html" class="card">
+            <div class="icon">📤</div>
+            Fungsi Output
+        </a>
+
+        <a href="variabledantipedata.html" class="card">
+            <div class="icon">📦</div>
+            Variabel & Tipe Data
+        </a>
+
+        <a href="jendeladialogduntukinput.html" class="card">
+            <div class="icon">💬</div>
+            Input Dialog
+        </a>
+
+        <a href="operator.html" class="card">
+            <div class="icon">🧮</div>
+            Operator
+        </a>
+
+        <a href="percabangan.html" class="card">
+            <div class="icon">🔀</div>
+            Percabangan
+        </a>
+
+        <a href="perulangan.html" class="card">
+            <div class="icon">🔁</div>
+            Perulangan
+        </a>
+
+        <a href="strukturdanarray.html" class="card">
+            <div class="icon">📊</div>
+            Struktur & Array
+        </a>
+
+        <a href="fungsi.html" class="card">
+            <div class="icon">⚙️</div>
+            Fungsi
+        </a>
+    </div>
+
+    <footer>
+        <p>✨ Dibuat oleh Bukit | Belajar JavaScript ✨</p>
+    </footer>
+
+</body>
+</html>
